@@ -1,0 +1,3 @@
+// Grouped models configuration placeholder
+// Individual models are resolved in models/ directory.
+export default {};
